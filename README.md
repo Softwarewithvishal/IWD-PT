@@ -1,4 +1,4 @@
-# IWD-PT
+# IWD-PR
 <?php
 // ============================================================
 // KD Polytechnic, Patan - College Portal
